@@ -1,6 +1,6 @@
 {
-  "atualizado": "2026-12-03",
-  "dataBase": "03/12/2026",
+  "atualizado": "2026-12-04",
+  "dataBase": "04/12/2026",
   "titulos": [
     {
       "nome": "Tesouro Selic 2027",
@@ -8,7 +8,7 @@
       "tipo": "selic",
       "vencimento": "01/03/2027",
       "taxa": 0.07,
-      "pu": 20435.39
+      "pu": 20445.64
     },
     {
       "nome": "Tesouro Selic 2028",
@@ -16,15 +16,15 @@
       "tipo": "selic",
       "vencimento": "01/03/2028",
       "taxa": 0.05,
-      "pu": 20425.5
+      "pu": 20435.62
     },
     {
       "nome": "Tesouro Selic 2029",
       "tipoTitulo": "Tesouro Selic",
       "tipo": "selic",
       "vencimento": "01/03/2029",
-      "taxa": 0.06,
-      "pu": 20409.1
+      "taxa": 0.07,
+      "pu": 20419.39
     },
     {
       "nome": "Tesouro Selic 2031",
@@ -32,247 +32,247 @@
       "tipo": "selic",
       "vencimento": "01/03/2031",
       "taxa": 0.12,
-      "pu": 20335.4
+      "pu": 20345.49
     },
     {
       "nome": "Tesouro Prefixado 2027",
       "tipoTitulo": "Tesouro Prefixado",
       "tipo": "prefixado",
       "vencimento": "01/01/2027",
-      "taxa": 13.54,
-      "pu": 990.47
+      "taxa": 13.53,
+      "pu": 990.97
     },
     {
       "nome": "Tesouro Prefixado 2028",
       "tipoTitulo": "Tesouro Prefixado",
       "tipo": "prefixado",
       "vencimento": "01/01/2028",
-      "taxa": 13.58,
-      "pu": 872.46
+      "taxa": 13.77,
+      "pu": 871.34
     },
     {
       "nome": "Tesouro Prefixado 2029",
       "tipoTitulo": "Tesouro Prefixado",
       "tipo": "prefixado",
       "vencimento": "01/01/2029",
-      "taxa": 13.75,
-      "pu": 767.34
+      "taxa": 14.03,
+      "pu": 763.87
     },
     {
       "nome": "Tesouro Prefixado 2031",
       "tipoTitulo": "Tesouro Prefixado",
       "tipo": "prefixado",
       "vencimento": "01/01/2031",
-      "taxa": 14.08,
-      "pu": 587.03
+      "taxa": 14.41,
+      "pu": 580.52
     },
     {
       "nome": "Tesouro Prefixado 2032",
       "tipoTitulo": "Tesouro Prefixado",
       "tipo": "prefixado",
       "vencimento": "01/01/2032",
-      "taxa": 14.18,
-      "pu": 512.31
+      "taxa": 14.52,
+      "pu": 504.95
     },
     {
       "nome": "Tesouro IPCA+ 2029",
       "tipoTitulo": "Tesouro IPCA+",
       "tipo": "ipca",
       "vencimento": "15/05/2029",
-      "taxa": 7.26,
-      "pu": 4038
+      "taxa": 7.32,
+      "pu": 4035.05
     },
     {
       "nome": "Tesouro IPCA+ 2032",
       "tipoTitulo": "Tesouro IPCA+",
       "tipo": "ipca",
       "vencimento": "15/08/2032",
-      "taxa": 7.46,
-      "pu": 3182.61
+      "taxa": 7.55,
+      "pu": 3169.55
     },
     {
       "nome": "Tesouro IPCA+ 2035",
       "tipoTitulo": "Tesouro IPCA+",
       "tipo": "ipca",
       "vencimento": "15/05/2035",
-      "taxa": 7.42,
-      "pu": 2624.69
+      "taxa": 7.53,
+      "pu": 2603.89
     },
     {
       "nome": "Tesouro IPCA+ 2040",
       "tipoTitulo": "Tesouro IPCA+",
       "tipo": "ipca",
       "vencimento": "15/08/2040",
-      "taxa": 7.11,
-      "pu": 1877.02
+      "taxa": 7.25,
+      "pu": 1845.06
     },
     {
       "nome": "Tesouro IPCA+ 2045",
       "tipoTitulo": "Tesouro IPCA+",
       "tipo": "ipca",
       "vencimento": "15/05/2045",
-      "taxa": 7.09,
-      "pu": 1362.84
+      "taxa": 7.23,
+      "pu": 1331.41
     },
     {
       "nome": "Tesouro IPCA+ 2050",
       "tipoTitulo": "Tesouro IPCA+",
       "tipo": "ipca",
       "vencimento": "15/08/2050",
-      "taxa": 7.1,
-      "pu": 951.15
+      "taxa": 7.24,
+      "pu": 922.91
     },
     {
       "nome": "Tesouro Educa+ 2030",
       "tipoTitulo": "Tesouro Educa+",
       "tipo": null,
       "vencimento": "15/12/2030",
-      "taxa": 7.09,
-      "pu": 3414.49
+      "taxa": 7.14,
+      "pu": 3413.52
     },
     {
       "nome": "Tesouro Educa+ 2031",
       "tipoTitulo": "Tesouro Educa+",
       "tipo": null,
       "vencimento": "15/12/2031",
-      "taxa": 7.21,
-      "pu": 4025.42
+      "taxa": 7.26,
+      "pu": 4023.39
     },
     {
       "nome": "Tesouro Educa+ 2032",
       "tipoTitulo": "Tesouro Educa+",
       "tipo": null,
       "vencimento": "15/12/2032",
-      "taxa": 7.36,
-      "pu": 3738.4
+      "taxa": 7.43,
+      "pu": 3732.46
     },
     {
       "nome": "Tesouro Educa+ 2033",
       "tipoTitulo": "Tesouro Educa+",
       "tipo": null,
       "vencimento": "15/12/2033",
-      "taxa": 7.41,
-      "pu": 3476.49
+      "taxa": 7.49,
+      "pu": 3467.32
     },
     {
       "nome": "Tesouro Educa+ 2034",
       "tipoTitulo": "Tesouro Educa+",
       "tipo": null,
       "vencimento": "15/12/2034",
-      "taxa": 7.43,
-      "pu": 3234.22
+      "taxa": 7.52,
+      "pu": 3221.69
     },
     {
       "nome": "Tesouro Educa+ 2035",
       "tipoTitulo": "Tesouro Educa+",
       "tipo": null,
       "vencimento": "15/12/2035",
-      "taxa": 7.43,
-      "pu": 3011.44
+      "taxa": 7.53,
+      "pu": 2995.49
     },
     {
       "nome": "Tesouro Educa+ 2036",
       "tipoTitulo": "Tesouro Educa+",
       "tipo": null,
       "vencimento": "15/12/2036",
-      "taxa": 7.4,
-      "pu": 2809.99
+      "taxa": 7.5,
+      "pu": 2792.51
     },
     {
       "nome": "Tesouro Educa+ 2037",
       "tipoTitulo": "Tesouro Educa+",
       "tipo": null,
       "vencimento": "15/12/2037",
-      "taxa": 7.36,
-      "pu": 2625.71
+      "taxa": 7.46,
+      "pu": 2606.95
     },
     {
       "nome": "Tesouro Educa+ 2038",
       "tipoTitulo": "Tesouro Educa+",
       "tipo": null,
       "vencimento": "15/12/2038",
-      "taxa": 7.31,
-      "pu": 2457.9
+      "taxa": 7.42,
+      "pu": 2435.95
     },
     {
       "nome": "Tesouro Educa+ 2039",
       "tipoTitulo": "Tesouro Educa+",
       "tipo": null,
       "vencimento": "15/12/2039",
-      "taxa": 7.25,
-      "pu": 2305.13
+      "taxa": 7.37,
+      "pu": 2280
     },
     {
       "nome": "Tesouro Educa+ 2040",
       "tipoTitulo": "Tesouro Educa+",
       "tipo": null,
       "vencimento": "15/12/2040",
-      "taxa": 7.2,
-      "pu": 2161.49
+      "taxa": 7.32,
+      "pu": 2135.53
     },
     {
       "nome": "Tesouro Educa+ 2041",
       "tipoTitulo": "Tesouro Educa+",
       "tipo": null,
       "vencimento": "15/12/2041",
-      "taxa": 7.16,
-      "pu": 2026.28
+      "taxa": 7.29,
+      "pu": 1997.4
     },
     {
       "nome": "Tesouro Educa+ 2042",
       "tipoTitulo": "Tesouro Educa+",
       "tipo": null,
       "vencimento": "15/12/2042",
-      "taxa": 7.13,
-      "pu": 1898.6
+      "taxa": 7.27,
+      "pu": 1866.95
     },
     {
       "nome": "Tesouro Educa+ 2043",
       "tipoTitulo": "Tesouro Educa+",
       "tipo": null,
       "vencimento": "15/12/2043",
-      "taxa": 7.11,
-      "pu": 1777.42
+      "taxa": 7.25,
+      "pu": 1745.51
     },
     {
       "nome": "Tesouro Educa+ 2044",
       "tipoTitulo": "Tesouro Educa+",
       "tipo": null,
       "vencimento": "15/12/2044",
-      "taxa": 7.1,
-      "pu": 1662.34
+      "taxa": 7.25,
+      "pu": 1628.04
     },
     {
       "nome": "Tesouro Educa+ 2045",
       "tipoTitulo": "Tesouro Educa+",
       "tipo": null,
       "vencimento": "15/12/2045",
-      "taxa": 7.1,
-      "pu": 1552.75
+      "taxa": 7.24,
+      "pu": 1520.91
     },
     {
       "nome": "Tesouro Educa+ 2046",
       "tipoTitulo": "Tesouro Educa+",
       "tipo": null,
       "vencimento": "15/12/2046",
-      "taxa": 7.1,
-      "pu": 1450.47
+      "taxa": 7.24,
+      "pu": 1418.89
     },
     {
       "nome": "Tesouro Educa+ 2047",
       "tipoTitulo": "Tesouro Educa+",
       "tipo": null,
       "vencimento": "15/12/2047",
-      "taxa": 7.09,
-      "pu": 1357.36
+      "taxa": 7.24,
+      "pu": 1323.82
     },
     {
       "nome": "Tesouro Educa+ 2048",
       "tipoTitulo": "Tesouro Educa+",
       "tipo": null,
       "vencimento": "15/12/2048",
-      "taxa": 7.09,
-      "pu": 1268.18
+      "taxa": 7.24,
+      "pu": 1235.12
     },
     {
       "nome": "Tesouro IGPM+ com Juros Semestrais 2031",
@@ -280,191 +280,191 @@
       "tipo": null,
       "vencimento": "01/01/2031",
       "taxa": 7.59,
-      "pu": 8210.69
+      "pu": 8217.27
     },
     {
       "nome": "Tesouro IPCA+ com Juros Semestrais 2030",
       "tipoTitulo": "Tesouro IPCA+ com Juros Semestrais",
       "tipo": null,
       "vencimento": "15/08/2030",
-      "taxa": 7.37,
-      "pu": 4675.87
+      "taxa": 7.42,
+      "pu": 4671.66
     },
     {
       "nome": "Tesouro IPCA+ com Juros Semestrais 2032",
       "tipoTitulo": "Tesouro IPCA+ com Juros Semestrais",
       "tipo": null,
       "vencimento": "15/08/2032",
-      "taxa": 7.43,
-      "pu": 4574.11
+      "taxa": 7.51,
+      "pu": 4560.77
     },
     {
       "nome": "Tesouro IPCA+ com Juros Semestrais 2035",
       "tipoTitulo": "Tesouro IPCA+ com Juros Semestrais",
       "tipo": null,
       "vencimento": "15/05/2035",
-      "taxa": 7.4,
-      "pu": 4409.54
+      "taxa": 7.5,
+      "pu": 4385.26
     },
     {
       "nome": "Tesouro IPCA+ com Juros Semestrais 2037",
       "tipoTitulo": "Tesouro IPCA+ com Juros Semestrais",
       "tipo": null,
       "vencimento": "15/05/2037",
-      "taxa": 7.27,
-      "pu": 4387.1
+      "taxa": 7.37,
+      "pu": 4358.37
     },
     {
       "nome": "Tesouro IPCA+ com Juros Semestrais 2040",
       "tipoTitulo": "Tesouro IPCA+ com Juros Semestrais",
       "tipo": null,
       "vencimento": "15/08/2040",
-      "taxa": 7.17,
-      "pu": 4413.72
+      "taxa": 7.3,
+      "pu": 4368.07
     },
     {
       "nome": "Tesouro IPCA+ com Juros Semestrais 2045",
       "tipoTitulo": "Tesouro IPCA+ com Juros Semestrais",
       "tipo": null,
       "vencimento": "15/05/2045",
-      "taxa": 7.15,
-      "pu": 4272.92
+      "taxa": 7.28,
+      "pu": 4219.5
     },
     {
       "nome": "Tesouro IPCA+ com Juros Semestrais 2050",
       "tipoTitulo": "Tesouro IPCA+ com Juros Semestrais",
       "tipo": null,
       "vencimento": "15/08/2050",
-      "taxa": 7.15,
-      "pu": 4279.96
+      "taxa": 7.28,
+      "pu": 4221
     },
     {
       "nome": "Tesouro IPCA+ com Juros Semestrais 2055",
       "tipoTitulo": "Tesouro IPCA+ com Juros Semestrais",
       "tipo": null,
       "vencimento": "15/05/2055",
-      "taxa": 7.14,
-      "pu": 4175.41
+      "taxa": 7.26,
+      "pu": 4117.92
     },
     {
       "nome": "Tesouro IPCA+ com Juros Semestrais 2060",
       "tipoTitulo": "Tesouro IPCA+ com Juros Semestrais",
       "tipo": null,
       "vencimento": "15/08/2060",
-      "taxa": 7.16,
-      "pu": 4202.85
+      "taxa": 7.29,
+      "pu": 4138.33
     },
     {
       "nome": "Tesouro Prefixado com Juros Semestrais 2027",
       "tipoTitulo": "Tesouro Prefixado com Juros Semestrais",
       "tipo": null,
       "vencimento": "01/01/2027",
-      "taxa": 13.58,
-      "pu": 1038.78
+      "taxa": 13.57,
+      "pu": 1039.31
     },
     {
       "nome": "Tesouro Prefixado com Juros Semestrais 2029",
       "tipoTitulo": "Tesouro Prefixado com Juros Semestrais",
       "tipo": null,
       "vencimento": "01/01/2029",
-      "taxa": 13.63,
-      "pu": 982.83
+      "taxa": 13.9,
+      "pu": 979.09
     },
     {
       "nome": "Tesouro Prefixado com Juros Semestrais 2031",
       "tipoTitulo": "Tesouro Prefixado com Juros Semestrais",
       "tipo": null,
       "vencimento": "01/01/2031",
-      "taxa": 14.05,
-      "pu": 927.69
+      "taxa": 14.38,
+      "pu": 919.55
     },
     {
       "nome": "Tesouro Prefixado com Juros Semestrais 2033",
       "tipoTitulo": "Tesouro Prefixado com Juros Semestrais",
       "tipo": null,
       "vencimento": "01/01/2033",
-      "taxa": 14.24,
-      "pu": 883.09
+      "taxa": 14.57,
+      "pu": 872.59
     },
     {
       "nome": "Tesouro Prefixado com Juros Semestrais 2035",
       "tipoTitulo": "Tesouro Prefixado com Juros Semestrais",
       "tipo": null,
       "vencimento": "01/01/2035",
-      "taxa": 14.31,
-      "pu": 850.99
+      "taxa": 14.65,
+      "pu": 838.48
     },
     {
       "nome": "Tesouro Prefixado com Juros Semestrais 2037",
       "tipoTitulo": "Tesouro Prefixado com Juros Semestrais",
       "tipo": null,
       "vencimento": "01/01/2037",
-      "taxa": 14.27,
-      "pu": 829.43
+      "taxa": 14.61,
+      "pu": 815.71
     },
     {
       "nome": "Tesouro Renda+ Aposentadoria Extra 2049",
       "tipoTitulo": "Tesouro Renda+ Aposentadoria Extra",
       "tipo": null,
       "vencimento": "15/12/2049",
-      "taxa": 7.2,
-      "pu": 2096.81
+      "taxa": 7.33,
+      "pu": 2070.95
     },
     {
       "nome": "Tesouro Renda+ Aposentadoria Extra 2054",
       "tipoTitulo": "Tesouro Renda+ Aposentadoria Extra",
       "tipo": null,
       "vencimento": "15/12/2054",
-      "taxa": 7.14,
-      "pu": 1497.36
+      "taxa": 7.27,
+      "pu": 1469.96
     },
     {
       "nome": "Tesouro Renda+ Aposentadoria Extra 2059",
       "tipoTitulo": "Tesouro Renda+ Aposentadoria Extra",
       "tipo": null,
       "vencimento": "15/12/2059",
-      "taxa": 7.1,
-      "pu": 1071.05
+      "taxa": 7.24,
+      "pu": 1043.09
     },
     {
       "nome": "Tesouro Renda+ Aposentadoria Extra 2064",
       "tipoTitulo": "Tesouro Renda+ Aposentadoria Extra",
       "tipo": null,
       "vencimento": "15/12/2064",
-      "taxa": 7.11,
-      "pu": 759.95
+      "taxa": 7.24,
+      "pu": 737.09
     },
     {
       "nome": "Tesouro Renda+ Aposentadoria Extra 2069",
       "tipoTitulo": "Tesouro Renda+ Aposentadoria Extra",
       "tipo": null,
       "vencimento": "15/12/2069",
-      "taxa": 7.12,
-      "pu": 538.64
+      "taxa": 7.25,
+      "pu": 519.3
     },
     {
       "nome": "Tesouro Renda+ Aposentadoria Extra 2074",
       "tipoTitulo": "Tesouro Renda+ Aposentadoria Extra",
       "tipo": null,
       "vencimento": "15/12/2074",
-      "taxa": 7.13,
-      "pu": 381.41
+      "taxa": 7.27,
+      "pu": 364.3
     },
     {
       "nome": "Tesouro Renda+ Aposentadoria Extra 2079",
       "tipoTitulo": "Tesouro Renda+ Aposentadoria Extra",
       "tipo": null,
       "vencimento": "15/12/2079",
-      "taxa": 7.15,
-      "pu": 268.79
+      "taxa": 7.29,
+      "pu": 255.07
     },
     {
       "nome": "Tesouro Renda+ Aposentadoria Extra 2084",
       "tipoTitulo": "Tesouro Renda+ Aposentadoria Extra",
       "tipo": null,
       "vencimento": "15/12/2084",
-      "taxa": 7.15,
-      "pu": 190.7
+      "taxa": 7.29,
+      "pu": 179.8
     }
   ],
   "fonte": "Tesouro Transparente (Tesouro Nacional)",
